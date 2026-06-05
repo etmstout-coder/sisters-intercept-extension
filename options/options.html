@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sister's Local Intercept Options</title>
+  <style>
+    body { margin: 0; padding: 32px; background: #fbf7ef; color: #26231d; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    main { max-width: 620px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; color: #1f3a2e; font-family: Lora, Georgia, serif; font-size: 34px; font-weight: 500; }
+    p { margin: 0 0 24px; color: rgba(38, 35, 29, 0.72); line-height: 1.5; }
+    .panel { border: 1px solid rgba(31, 58, 46, 0.18); border-radius: 8px; background: #fffdf8; }
+    label { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 20px; border-bottom: 1px solid rgba(31, 58, 46, 0.12); font-weight: 700; }
+    label:last-child { border-bottom: 0; }
+    input { width: 20px; height: 20px; accent-color: #1f3a2e; }
+    .status { margin-top: 16px; min-height: 20px; color: #1f3a2e; font-size: 13px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sister's Local Intercept</h1>
+    <p>Choose where we show Vermont-made alternatives above search results.</p>
+    <section class="panel" aria-label="Site settings">
+      <label>Enable on Amazon <input type="checkbox" id="amazonEnabled"></label>
+      <label>Enable on Walmart <input type="checkbox" id="walmartEnabled"></label>
+      <label>Enable on Target <input type="checkbox" id="targetEnabled"></label>
+    </section>
+    <div class="status" id="status" role="status"></div>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

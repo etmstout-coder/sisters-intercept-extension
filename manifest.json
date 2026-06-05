@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "Sister's Local Intercept",
+  "description": "Find Vermont-made alternatives when you search Amazon, Walmart, or Target.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.amazon.com/*",
+    "https://www.walmart.com/*",
+    "https://www.target.com/*",
+    "https://www.sisters.delivery/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Sister's Local Intercept",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.com/*",
+        "https://www.walmart.com/*",
+        "https://www.target.com/*"
+      ],
+      "js": [
+        "content/inject.js"
+      ],
+      "css": [
+        "content/banner.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content/sisters-logo.svg"
+      ],
+      "matches": [
+        "https://www.amazon.com/*",
+        "https://www.walmart.com/*",
+        "https://www.target.com/*"
+      ]
+    }
+  ]
+}

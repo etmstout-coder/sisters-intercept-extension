@@ -1,0 +1,9 @@
+{
+  "name": "sisters-intercept-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension for Sister's Local Intercept.",
+  "scripts": {
+    "check:json": "node -e \"JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')); JSON.parse(require('fs').readFileSync('package.json', 'utf8'))\""
+  }
+}

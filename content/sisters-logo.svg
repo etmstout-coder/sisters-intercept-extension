@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Sister's Local Intercept</title>
+  <desc id="desc">Pine green Sister's monogram on a warm paper field.</desc>
+  <rect width="128" height="128" rx="24" fill="#FBF7EF"/>
+  <path d="M25 89c10 9 23 14 39 14 22 0 38-11 38-28 0-15-11-22-33-27-15-4-21-7-21-14 0-6 6-10 16-10 11 0 21 4 30 11l7-15C91 11 78 7 64 7 42 7 29 19 29 35c0 16 12 24 34 29 14 3 20 6 20 13 0 7-7 11-18 11-13 0-24-5-33-14L25 89Z" fill="#1F3A2E"/>
+  <path d="M30 109c21-6 44-6 68 0" fill="none" stroke="#C56B4D" stroke-width="5" stroke-linecap="round"/>
+</svg>
